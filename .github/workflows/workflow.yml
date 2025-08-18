@@ -79,7 +79,7 @@ jobs:
 
     docker:
         name: containerization
-        needs: [code-coverage,unit-testing]
+        needs: code-coverage
         permissions:
             contents: read
             packages: write
